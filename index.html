@@ -8,35 +8,175 @@
     :root{--preto:#111827;--laranja:#ff6b00;--verde:#16a34a;--fundo:#f3f4f6;--branco:#fff;--borda:#e5e7eb;--cinza:#4b5563}
     *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
     html{scroll-behavior:smooth}
-    body{background:var(--fundo);color:var(--preto);line-height:1.6}
-    header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid var(--borda)}
-    .nav-wrap{max-width:1040px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-    .logo{display:inline-flex;align-items:center;text-decoration:none;font-size:1.5rem;font-weight:800}
-    .logo .ronda{color:#000}.logo .geo{color:var(--laranja)}.logo .check{color:var(--verde);margin-left:10px;font-size:1.25rem}
-    nav{display:flex;align-items:center;gap:14px}
-    nav a{text-decoration:none;color:var(--preto);font-weight:600;font-size:.92rem}
-    nav a.btn-nav{background:var(--laranja);color:#fff;padding:8px 14px;border-radius:8px}
-    .hero{max-width:820px;margin:0 auto;padding:52px 20px 32px;text-align:center}
-    .badge{display:inline-block;background:#fff7ed;color:var(--laranja);border:1px solid #fdba74;padding:5px 14px;border-radius:999px;font-size:.82rem;font-weight:700;margin-bottom:14px}
-    .hero h1{font-size:2.1rem;line-height:1.15;margin-bottom:12px;font-weight:800}
-    .hero p{color:var(--cinza);max-width:580px;margin:0 auto 22px}
-    .botoes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;font-size:.94rem;padding:12px 20px;border-radius:10px}
-    .btn-laranja{background:var(--laranja);color:#fff}.btn-verde{background:var(--verde);color:#fff}.btn-escuro{background:var(--preto);color:#fff}
-    .secao{max-width:1040px;margin:0 auto;padding:28px 20px}
-    .secao-titulo{text-align:center;margin-bottom:20px}
-    .secao-titulo h2{font-size:1.5rem;font-weight:800}
-    .secao-titulo p{color:var(--cinza);font-size:.92rem;margin-top:4px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-    .card{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
-    .card h3{font-size:1.06rem;margin-bottom:6px}.card p{color:var(--cinza);font-size:.9rem}
-    .card-rodape{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid #f1f5f9}
-    .status{font-size:.8rem;font-weight:700;padding:4px 10px;border-radius:999px;background:#dcfce7;color:var(--verde)}
-    .status.breve{background:#fff7ed;color:var(--laranja)}
-    .link-card{text-decoration:none;color:var(--laranja);font-weight:700;font-size:.9rem}
-    .contato-box{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:30px 20px;text-align:center}
-    .contato-info{margin:12px 0 20px;color:var(--cinza)}.contato-info strong{color:var(--preto)}
-    footer{margin-top:32px;background:#fff;border-top:1px solid var(--borda);text-align:center;padding:20px 16px;color:var(--cinza);font-size:.86rem}
-    @media(max-width:560px){nav a.hide-mobile{display:none}}
+    body{background:var(--fundo);color:var(--preto);line-height:1.5}
+    header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--borda)}
+    .wrap{max-width:880px;margin:0 auto;padding:12px 16px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .logo{text-decoration:none;font-size:1.35rem;font-weight:800;display:inline-flex;align-items:center}
+    .logo .r{color:#000}.logo .g{color:var(--laranja)}.logo .v{color:var(--verde);margin-left:8px;font-size:1.1rem}
+    .links{display:flex;gap:12px}
+    .links a{text-decoration:none;color:var(--preto);font-weight:700;font-size:.9rem}
+    .hero,.box{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:20px;margin-top:14px}
+    .hero{text-align:center}
+    .selo{display:inline-block;background:#fff7ed;color:var(--laranja);border:1px solid #fdba74;padding:4px 12px;border-radius:999px;font-size:.78rem;font-weight:700;margin-bottom:8px}
+    h1{font-size:1.8rem;font-weight:800;margin-bottom:6px}
+    .hero p{color:var(--cinza);font-size:.94rem;margin-bottom:12px}
+    .app{background:#f9fafb;border:1px dashed #cbd5e1;border-radius:9px;padding:8px 12px;font-size:.86rem;color:var(--cinza);margin:0 auto 14px;max-width:520px}
+    .acoes{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+    .btn{border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:.9rem;padding:10px 15px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center}
+    .laranja{background:var(--laranja);color:#fff}.verde{background:var(--verde);color:#fff}.escuro{background:var(--preto);color:#fff}.claro{background:#e5e7eb;color:var(--preto)}
+    .topo-sec{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+    h2{font-size:1.12rem;font-weight:800}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+    .item{border:1px solid var(--borda);border-radius:10px;padding:12px;background:#fafafa;display:flex;flex-direction:column;gap:8px}
+    .item.main{background:#fffaf5;border-color:#fdba74}
+    .item-top{display:flex;justify-content:space-between;align-items:center;gap:6px}
+    .tag{font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:#dcfce7;color:var(--verde);white-space:nowrap}
+    .tag.breve{background:#fff7ed;color:var(--laranja)}
+    .item a{color:var(--laranja);font-weight:700;font-size:.86rem;text-decoration:none}
+    .form-add{display:none;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--borda)}
+    .form-add.aberto{display:grid}
+    input,select,textarea{width:100%;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px;font-size:.92rem;background:#fff}
+    .dados{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:8px;font-size:.88rem;color:var(--cinza);margin-bottom:10px}
+    .dados strong{color:var(--preto)}
+    .zap-form{display:grid;gap:8px;margin-top:8px}
+    footer{text-align:center;padding:18px 14px;color:var(--cinza);font-size:.82rem}
   </style>
 </head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#inicio" class="logo"><span class="r">Ronda</span><span class="g">Geo</span><span class="v">&#10004;</span></a>
+      <nav class="links">
+        <a href="#inicio">Início</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#empresa">Empresa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="inicio" class="hero">
+      <span class="selo">QR Code</span>
+      <h1>RondaGeo — Rondas Inteligentes</h1>
+      <p>Plataforma principal e base de todos os projetos RondaGeo.</p>
+      <div class="app">Aplicativo futuro: em preparo para <strong>Google Play</strong>.</div>
+      <div class="acoes">
+        <a class="btn laranja" href="https://edinhomiranda369-coder.github.io/Ponto-ronda/" target="_blank" rel="noopener">Abrir QR</a>
+        <a class="btn escuro" href="tel:+5511981262401">Ligar</a>
+        <a class="btn verde" href="#empresa">WhatsApp</a>
+      </div>
+    </section>
+
+    <section id="projetos" class="box">
+      <div class="topo-sec">
+        <h2>Projetos RondaGeo</h2>
+        <button type="button" class="btn claro" id="btnAdd">+ Nome do projeto</button>
+      </div>
+      <div class="grid" id="lista">
+        <article class="item main">
+          <div class="item-top"><strong>RondaGeo QR</strong><span class="tag">Ativo</span></div>
+          <a href="https://edinhomiranda369-coder.github.io/Ponto-ronda/" target="_blank" rel="noopener">Abrir &rarr;</a>
+        </article>
+        <article class="item">
+          <div class="item-top"><strong>RondaGeo Visitantes</strong><span class="tag breve">Em breve</span></div>
+        </article>
+        <article class="item">
+          <div class="item-top"><strong>RondaGeo Rádio HT</strong><span class="tag">Ativo</span></div>
+          <a href="https://edinhomiranda369-coder.github.io/rondageo-colina_contestes/" target="_blank" rel="noopener">Abrir &rarr;</a>
+        </article>
+        <article class="item">
+          <div class="item-top"><strong>RondaGeo Checklist</strong><span class="tag">Ativo</span></div>
+          <a href="https://edinhomiranda369-coder.github.io/rondageo-checklist/" target="_blank" rel="noopener">Abrir &rarr;</a>
+        </article>
+      </div>
+
+      <form class="form-add" id="formProj">
+        <input type="text" id="nomeProj" placeholder="Ex: RondaGeo Condomínio X" required />
+        <input type="url" id="urlProj" placeholder="Link https://... (opcional)" />
+        <select id="statusProj">
+          <option value="Ativo">Ativo</option>
+          <option value="Em breve">Em breve</option>
+        </select>
+        <div class="acoes">
+          <button type="submit" class="btn laranja">Adicionar</button>
+          <button type="button" class="btn escuro" id="btnCopiar">Copiar HTML</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="empresa" class="box">
+      <div class="topo-sec"><h2>Dados e contato</h2></div>
+      <div class="dados">
+        <div><strong>Marca:</strong> RondaGeo — Rondas Inteligentes</div>
+        <div><strong>CNPJ:</strong> 70.594.133/0001-19</div>
+        <div><strong>Fone:</strong> (11) 98126-2401</div>
+        <div><strong>E-mail:</strong> rondageoqr@gmail.com</div>
+        <div><strong>Base:</strong> Osasco / SP</div>
+      </div>
+      <div class="acoes" style="justify-content:flex-start">
+        <a class="btn escuro" href="tel:+5511981262401">Ligar agora</a>
+        <a class="btn claro" href="mailto:rondageoqr@gmail.com">E-mail</a>
+      </div>
+      <form class="zap-form" id="formZap">
+        <textarea id="msgZap" rows="2" placeholder="Digite sua mensagem para ir ao WhatsApp..."></textarea>
+        <button type="submit" class="btn verde">Ir para o WhatsApp</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>RondaGeo — Rondas Inteligentes &bull; CNPJ 70.594.133/0001-19</footer>
+
+  <script>
+    const KEY = "rondageo_nomes_v1";
+    const lista = document.getElementById("lista");
+    const form = document.getElementById("formProj");
+    const btnAdd = document.getElementById("btnAdd");
+    const btnCopiar = document.getElementById("btnCopiar");
+
+    function cardEl(p) {
+      const el = document.createElement("article");
+      el.className = "item";
+      const cls = p.status === "Em breve" ? "tag breve" : "tag";
+      el.innerHTML = `<div class="item-top"><strong>${p.nome}</strong><span class="${cls}">${p.status}</span></div>` +
+        (p.url ? `<a href="${p.url}" target="_blank" rel="noopener">Abrir &rarr;</a>` : "");
+      return el;
+    }
+
+    (JSON.parse(localStorage.getItem(KEY) || "[]")).forEach(p => lista.appendChild(cardEl(p)));
+
+    btnAdd.addEventListener("click", () => form.classList.toggle("aberto"));
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("nomeProj").value.trim();
+      const url = document.getElementById("urlProj").value.trim();
+      const status = document.getElementById("statusProj").value;
+      if (!nome) return;
+      const item = { nome, url, status };
+      const salvos = JSON.parse(localStorage.getItem(KEY) || "[]");
+      salvos.push(item);
+      localStorage.setItem(KEY, JSON.stringify(salvos));
+      lista.appendChild(cardEl(item));
+      form.reset();
+    });
+
+    btnCopiar.addEventListener("click", () => {
+      const nome = document.getElementById("nomeProj").value.trim() || "RondaGeo Projeto";
+      const url = document.getElementById("urlProj").value.trim();
+      const status = document.getElementById("statusProj").value;
+      const cls = status === "Em breve" ? "tag breve" : "tag";
+      const html = `<article class="item"><div class="item-top"><strong>${nome}</strong><span class="${cls}">${status}</span></div>${url ? `<a href="${url}" target="_blank" rel="noopener">Abrir &rarr;</a>` : ""}</article>`;
+      navigator.clipboard?.writeText(html);
+      btnCopiar.textContent = "Copiado!";
+      setTimeout(() => (btnCopiar.textContent = "Copiar HTML"), 1500);
+    });
+
+    document.getElementById("formZap").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const texto = document.getElementById("msgZap").value.trim() || "Olá, gostaria de falar sobre a RondaGeo.";
+      window.open(`https://wa.me/5511981262401?text=${encodeURIComponent(texto)}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
