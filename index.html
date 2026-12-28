@@ -5,47 +5,88 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RondaGeo — Rondas Inteligentes</title>
   <style>
-    :root {
-      --preto: #111827;
-      --laranja: #ff6b00;
-      --verde: #16a34a;
-      --fundo: #f9fafb;
-      --branco: #ffffff;
-      --cinza: #6b7280;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
-    html { scroll-behavior: smooth; }
-    body { background: var(--fundo); color: var(--preto); line-height: 1.6; }
-
-    header {
-      background: var(--branco);
-      border-bottom: 1px solid #e5e7eb;
-      padding: 16px 24px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: sticky;
-      top: 0;
-    }
-    .logo { font-size: 1.6rem; font-weight: 800; text-decoration: none; display: flex; align-items: center; }
-    .logo .ronda { color: #000000; }
-    .logo .geo { color: var(--laranja); }
-    .logo .check { color: var(--verde); font-size: 1.4rem; margin-left: 8px; }
-
-    nav a { text-decoration: none; color: var(--preto); font-weight: 600; margin-left: 16px; font-size: 0.95rem; }
-    nav a.btn-nav { background: var(--laranja); color: var(--branco); padding: 8px 14px; border-radius: 6px; }
-
-    .hero { text-align: center; padding: 56px 20px 36px; max-width: 800px; margin: 0 auto; }
-    .badge {
-      display: inline-block; background: #fff7ed; color: var(--laranja);
-      border: 1px solid var(--laranja); padding: 4px 12px; border-radius: 20px;
-      font-size: 0.85rem; font-weight: bold; margin-bottom: 16px;
-    }
-    .hero h1 { font-size: 2rem; margin-bottom: 12px; }
-    .hero p { color: var(--cinza); margin-bottom: 24px; }
-
-    .botoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
-    .btn { display: inline-block; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 0.95rem; }
-    .btn-verde { background: var(--verde); color: var(--branco); }
-    .
-
+    :root{--preto:#111827;--laranja:#ff6b00;--verde:#16a34a;--fundo:#f9fafb;--branco:#fff;--cinza:#6b7280}
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Arial,sans-serif}
+    html{scroll-behavior:smooth}
+    body{background:var(--fundo);color:var(--preto);line-height:1.6}
+    header{background:var(--branco);border-bottom:1px solid #e5e7eb;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+    .logo{font-size:1.5rem;font-weight:800;text-decoration:none;display:flex;align-items:center}
+    .logo .ronda{color:#000}.logo .geo{color:var(--laranja)}.logo .check{color:var(--verde);margin-left:8px}
+    nav a{text-decoration:none;color:var(--preto);font-weight:600;margin-left:14px;font-size:.92rem}
+    nav a.btn-nav{background:var(--laranja);color:#fff;padding:7px 12px;border-radius:6px}
+    .hero{text-align:center;padding:48px 20px 28px;max-width:780px;margin:0 auto}
+    .badge{display:inline-block;background:#fff7ed;color:var(--laranja);border:1px solid var(--laranja);padding:4px 12px;border-radius:20px;font-size:.82rem;font-weight:700;margin-bottom:14px}
+    .hero h1{font-size:1.9rem;margin-bottom:10px}.hero p{color:var(--cinza);margin-bottom:20px}
+    .botoes{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:700;font-size:.92rem}
+    .btn-verde{background:var(--verde);color:#fff}.btn-laranja{background:var(--laranja);color:#fff}.btn-escuro{background:var(--preto);color:#fff}
+    .secao{max-width:980px;margin:0 auto;padding:30px 20px}.secao h2{text-align:center;margin-bottom:18px;font-size:1.45rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+    .card{background:var(--branco);padding:20px;border-radius:10px;border:1px solid #e5e7eb;display:flex;flex-direction:column;justify-content:space-between}
+    .card h3{margin-bottom:6px;font-size:1.08rem}.card p{color:var(--cinza);font-size:.9rem;margin-bottom:12px}
+    .status{font-size:.8rem;font-weight:700;color:var(--verde)}.status.breve{color:var(--laranja)}
+    .link-card{font-size:.85rem;font-weight:700;color:var(--laranja);text-decoration:none;float:right}
+    .contato-box{background:var(--branco);border:1px solid #e5e7eb;border-radius:10px;padding:28px 20px;text-align:center}
+    .contato-info{margin:12px 0 20px;color:var(--cinza)}.contato-info strong{color:var(--preto)}
+    footer{text-align:center;padding:18px;font-size:.85rem;color:var(--cinza);border-top:1px solid #e5e7eb;margin-top:24px;background:var(--branco)}
+    @media(max-width:520px){nav a.hide-mobile{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#" class="logo"><span class="ronda">Ronda</span><span class="geo">Geo</span><span class="check">&#10004;</span></a>
+    <nav>
+      <a href="#solucoes" class="hide-mobile">Soluções</a>
+      <a href="#empresas" class="hide-mobile">Empresas</a>
+      <a href="#contato" class="btn-nav">Contato</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <span class="badge">Aplicativo em breve na Google Play</span>
+      <h1>Rondas Inteligentes e Controle Condominial</h1>
+      <p>Tecnologia prática via QR Code para segurança, portaria e gestão de condomínios.</p>
+      <div class="botoes">
+        <a href="https://edinhomiranda369-coder.github.io/rondageo-colina_contestes/" target="_blank" rel="noopener noreferrer" class="btn btn-laranja">RondaGeo — Rádio HT</a>
+        <a href="https://wa.me/5511981262401?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20RondaGeo!" target="_blank" rel="noopener noreferrer" class="btn btn-verde">Falar no WhatsApp</a>
+      </div>
+    </section>
+    <section id="solucoes" class="secao">
+      <h2>Soluções RondaGeo</h2>
+      <div class="grid">
+        <div class="card"><div><h3>RondaGeo — Teste de Rádio HT (Colina)</h3><p>Checklist operacional e registro diário de testes de rádio HT.</p></div><div><span class="status">Ativo</span><a href="https://edinhomiranda369-coder.github.io/rondageo-colina_contestes/" target="_blank" rel="noopener noreferrer" class="link-card">Abrir &rarr;</a></div></div>
+        <div class="card"><div><h3>RondaGeo Checklist</h3><p>Rotinas rápidas de verificação e conformidade no condomínio.</p></div><div><span class="status">Disponível</span><a href="https://edinhomiranda369-coder.github.io/rondageo-checklist/" target="_blank" rel="noopener noreferrer" class="link-card">Abrir &rarr;</a></div></div>
+        <div class="card"><div><h3>RondaGeo Visitantes &amp; QR (App)</h3><p>Controle de rondas via QR Code e gestão de visitantes.</p></div><div><span class="status breve">Em breve</span></div></div>
+      </div>
+    </section>
+    <section id="empresas" class="secao">
+      <h2>Empresas e Projetos</h2>
+      <div class="grid">
+        <div class="card"><div><h3>Sucesso Serviços de Tecnologia</h3><p>Desenvolvimento e soluções digitais para condomínios e segurança.</p></div><div><span class="status">Parceira oficial</span></div></div>
+        <!-- NOVA EMPRESA: copie o div.card abaixo e cole aqui -->
+        <div class="card"><div><h3>Nome da Empresa</h3><p>Descrição curta do condomínio ou projeto.</p></div><div><span class="status breve">Em implantação</span></div></div>
+      </div>
+    </section>
+    <section id="contato" class="secao">
+      <div class="contato-box">
+        <h2>Contato</h2>
+        <div class="contato-info">
+          <p><strong>Telefone / WhatsApp:</strong> (11) 98126-2401</p>
+          <p><strong>E-mail:</strong> rondageoqr@gmail.com</p>
+          <p><strong>Atendimento:</strong> Osasco / São Paulo e região</p>
+          <p><strong>CNPJ:</strong> 70.594.133/0001-19</p>
+        </div>
+        <div class="botoes">
+          <a href="https://wa.me/5511981262401?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20a%20RondaGeo!" target="_blank" rel="noopener noreferrer" class="btn btn-verde">WhatsApp</a>
+          <a href="tel:+5511981262401" class="btn btn-escuro">Ligar agora</a>
+          <a href="mailto:rondageoqr@gmail.com" class="btn btn-escuro">E-mail</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2026 RondaGeo — Rondas Inteligentes. CNPJ: 70.594.133/0001-19</p>
+    <p>Tel: (11) 98126-2401 | rondageoqr@gmail.com</p>
+  </footer>
+</body>
+</html>
